@@ -2,7 +2,7 @@
 
 # Conta Segura: autenticação com recuperação de senha e 2FA
 
-[![Testes](https://github.com/NullVulp/auth-password-reset/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/auth-password-reset/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/auth-password-reset/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/auth-password-reset/actions/workflows/testes.yml)
 
 Autenticação completa, do jeito que se espera de um sistema em produção:
 
@@ -135,8 +135,8 @@ São 24 testes:
 
 Três projetos de autenticação, do básico ao completo:
 
-- [#12 Página de login com validação](https://github.com/NullVulp/login-validation): o básico bem feito: senha com scrypt, sessão em cookie HttpOnly e bloqueio após tentativas.
-- [#32 Autenticação JWT](https://github.com/NullVulp/jwt-auth-api): tokens: JWT assinado (EdDSA), JWKS, refresh token com rotação e detecção de reuso.
+- [#12 Página de login com validação](https://github.com/CodeWhispering/login-validation): o básico bem feito: senha com scrypt, sessão em cookie HttpOnly e bloqueio após tentativas.
+- [#32 Autenticação JWT](https://github.com/CodeWhispering/jwt-auth-api): tokens: JWT assinado (EdDSA), JWKS, refresh token com rotação e detecção de reuso.
 - **#91 Autenticação com 2FA e recuperação de senha (este):** o ciclo completo da conta: recuperação de senha, 2FA (TOTP), dispositivos conectados e aviso de login novo.
 
 ## Revisão de segurança

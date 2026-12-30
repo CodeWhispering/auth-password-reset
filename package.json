@@ -4,7 +4,7 @@
   "description": "Autenticação completa: cadastro, login com bloqueio, recuperação de senha por link de uso único, verificação em duas etapas (TOTP) com códigos de recuperação, aparelhos conectados e alerta de acesso novo. React + TypeScript no front, Node.js com SQLite no back.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",
